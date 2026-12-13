@@ -80,7 +80,7 @@
 
     const b = rutina.base;
     const baseHtml = b ? `
-      <p class="question">Core</p>
+      <p class="question">Always-on</p>
       <nav class="entreno-list">
         <a class="entreno-btn entreno-base" href="#/entreno/${esc(b.id)}" style="text-decoration:none">
           <span class="name">${esc(b.nombre)}</span>
