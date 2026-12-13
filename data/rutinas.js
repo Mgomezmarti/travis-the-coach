@@ -72,23 +72,28 @@ window.RUTINAS = [
         ejercicios: [
           {
             nombre: "Press inclinado en máquina Technogym",
+            imagenes: ["img/ejercicios/press-inclinado-maquina-0.jpg", "img/ejercicios/press-inclinado-maquina-1.jpg"],
             grupo: "Pecho superior y hombro",
             indicaciones: "Hombros a 45° del cuerpo."
           },
           {
             nombre: "Press de banca plano con mancuernas",
+            imagenes: ["img/ejercicios/press-banca-mancuernas-0.jpg", "img/ejercicios/press-banca-mancuernas-1.jpg"],
             grupo: "Pecho"
           },
           {
             nombre: "Press militar con mancuernas sentado",
+            imagenes: ["img/ejercicios/press-militar-sentado-0.jpg", "img/ejercicios/press-militar-sentado-1.jpg"],
             grupo: "Hombro anterior"
           },
           {
             nombre: "Elevaciones laterales en polea o con mancuernas",
+            imagenes: ["img/ejercicios/elevaciones-laterales-0.jpg", "img/ejercicios/elevaciones-laterales-1.jpg"],
             grupo: "Hombro medio"
           },
           {
             nombre: "Extensión de tríceps en polea alta con cuerda",
+            imagenes: ["img/ejercicios/triceps-polea-cuerda-0.jpg", "img/ejercicios/triceps-polea-cuerda-1.jpg"],
             grupo: "Tríceps"
           }
         ]
@@ -100,6 +105,7 @@ window.RUTINAS = [
         ejercicios: [
           {
             nombre: "Leg Press Technogym",
+            imagenes: ["img/ejercicios/leg-press-0.jpg", "img/ejercicios/leg-press-1.jpg"],
             grupo: "Cuádriceps y glúteo",
             series: "4×8-10",
             peso: "60-80 kg",
@@ -107,6 +113,7 @@ window.RUTINAS = [
           },
           {
             nombre: "Hip Thrust con barra",
+            imagenes: ["img/ejercicios/hip-thrust-0.jpg", "img/ejercicios/hip-thrust-1.jpg"],
             grupo: "Glúteo",
             series: "4×8-10",
             peso: "40-50 kg",
@@ -114,35 +121,41 @@ window.RUTINAS = [
           },
           {
             nombre: "Peso muerto rumano con mancuernas",
+            imagenes: ["img/ejercicios/peso-muerto-rumano-0.jpg", "img/ejercicios/peso-muerto-rumano-1.jpg"],
             grupo: "Isquios y glúteo",
             series: "3×10-12",
             peso: "30-40 kg"
           },
           {
             nombre: "Sentadilla búlgara unilateral",
+            imagenes: ["img/ejercicios/sentadilla-bulgara-0.jpg", "img/ejercicios/sentadilla-bulgara-1.jpg"],
             grupo: "Cuádriceps y glúteo",
             series: "3×10-12 por pierna",
             peso: "8-12 kg por mano"
           },
           {
             nombre: "Extensión de piernas",
+            imagenes: ["img/ejercicios/extension-piernas-0.jpg", "img/ejercicios/extension-piernas-1.jpg"],
             grupo: "Cuádriceps",
             series: "3×12-15",
             indicaciones: "Superserie con el curl femoral."
           },
           {
             nombre: "Curl femoral prone",
+            imagenes: ["img/ejercicios/curl-femoral-0.jpg", "img/ejercicios/curl-femoral-1.jpg"],
             grupo: "Isquios",
             series: "3×12-15",
             indicaciones: "Superserie con la extensión de piernas."
           },
           {
             nombre: "Press Pallof en polea o Plancha",
+            imagenes: ["img/ejercicios/pallof-press-0.jpg", "img/ejercicios/pallof-press-1.jpg"],
             grupo: "Core",
             series: "3×30-45 seg"
           },
           {
             nombre: "Abductor",
+            imagenes: ["img/ejercicios/abductor-0.jpg", "img/ejercicios/abductor-1.jpg"],
             grupo: "Glúteo medio"
           }
         ]
@@ -154,27 +167,33 @@ window.RUTINAS = [
         ejercicios: [
           {
             nombre: "Jalón al pecho / Lat Pulldown Technogym",
+            imagenes: ["img/ejercicios/jalon-pecho-0.jpg", "img/ejercicios/jalon-pecho-1.jpg"],
             grupo: "Dorsal y espalda alta"
           },
           {
             nombre: "Remo sentado en polea baja, agarre estrecho",
+            imagenes: ["img/ejercicios/remo-polea-baja-0.jpg", "img/ejercicios/remo-polea-baja-1.jpg"],
             grupo: "Espalda media",
             indicaciones: "No levantar los codos."
           },
           {
             nombre: "Remo unilateral con mancuerna",
+            imagenes: ["img/ejercicios/remo-unilateral-0.jpg", "img/ejercicios/remo-unilateral-1.jpg"],
             grupo: "Dorsal"
           },
           {
             nombre: "Pájaros / Reverse Fly en máquina o poleas",
+            imagenes: ["img/ejercicios/pajaros-maquina-0.jpg", "img/ejercicios/pajaros-maquina-1.jpg"],
             grupo: "Hombro posterior"
           },
           {
             nombre: "Curl de bíceps con mancuernas o polea baja",
+            imagenes: ["img/ejercicios/curl-biceps-0.jpg", "img/ejercicios/curl-biceps-1.jpg"],
             grupo: "Bíceps"
           },
           {
             nombre: "Face pull",
+            imagenes: ["img/ejercicios/face-pull-0.jpg", "img/ejercicios/face-pull-1.jpg"],
             grupo: "Hombro posterior"
           }
         ]
