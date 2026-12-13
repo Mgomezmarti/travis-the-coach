@@ -7,6 +7,9 @@
 //    series        (opcional)    ej. "4×8-10"
 //    peso          (opcional)    peso de referencia, ej. "60-80 kg"
 //    indicaciones  (opcional)    tips de técnica
+//
+//  "base" es un bloque fijo (abdominales) que se hace siempre,
+//  elijas el entreno que elijas. Mismos campos que un entreno.
 // ============================================================
 
 window.RUTINAS = [
@@ -14,6 +17,48 @@ window.RUTINAS = [
     id: "rutina-1",
     nombre: "Rutina 1 · Empuje / Pierna / Tirón",
     fechaInicio: "2026-09-12", // fecha de la primera sesión (AAAA-MM-DD)
+    base: {
+      id: "abdominales",
+      nombre: "Abdominales",
+      foco: "Base fija · se hace con cualquier entreno",
+      ejercicios: [
+        {
+          nombre: "Dead bug lento",
+          grupo: "Core profundo",
+          series: "3×6-8 por lado",
+          peso: "Peso corporal",
+          indicaciones: "Exhala largo y mantén la lumbar pegada al suelo."
+        },
+        {
+          nombre: "Crunch inverso en banco",
+          grupo: "Abdomen bajo",
+          series: "3×10-12",
+          peso: "Peso corporal",
+          indicaciones: "Rodillas al pecho y despega la pelvis: esa es la parte que cuenta."
+        },
+        {
+          nombre: "Crunch en polea alta de rodillas",
+          grupo: "Recto abdominal",
+          series: "3×10-12",
+          peso: "15-25 kg",
+          indicaciones: "Versión con carga progresiva del crunch con disco."
+        },
+        {
+          nombre: "Pallof press en polea",
+          grupo: "Oblicuos · antirrotación",
+          series: "3×8-10 por lado",
+          peso: "7,5-12,5 kg",
+          indicaciones: "Pausa de 2 s con los brazos estirados. Resiste la rotación."
+        },
+        {
+          nombre: "Bear hold",
+          grupo: "Core y estabilidad",
+          series: "3×20-30 s",
+          peso: "Peso corporal",
+          indicaciones: "En cuadrupedia, rodillas a 2 cm del suelo. Mantén."
+        }
+      ]
+    },
     entrenos: [
       {
         id: "empuje",

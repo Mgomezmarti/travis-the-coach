@@ -78,6 +78,17 @@
         <span class="count">${e.ejercicios.length} ejercicios</span>
       </a>`).join("");
 
+    const b = rutina.base;
+    const baseHtml = b ? `
+      <p class="question">Siempre</p>
+      <nav class="entreno-list">
+        <a class="entreno-btn entreno-base" href="#/entreno/${esc(b.id)}" style="text-decoration:none">
+          <span class="name">${esc(b.nombre)}</span>
+          ${b.foco ? `<span class="foco">${esc(b.foco)}</span>` : ""}
+          <span class="count">${b.ejercicios.length} ejercicios</span>
+        </a>
+      </nav>` : "";
+
     app.innerHTML = `
       ${topbar(false)}
       <section class="meta-rutina">
@@ -85,11 +96,14 @@
         <div class="week">${esc(semanaTxt)}</div>
       </section>
       <p class="question">¿Qué toca hoy?</p>
-      <nav class="entreno-list">${botones}</nav>`;
+      <nav class="entreno-list">${botones}</nav>
+      ${baseHtml}`;
   }
 
   function renderEntreno(id) {
-    const e = rutina && rutina.entrenos.find((x) => x.id === id);
+    const base = rutina && rutina.base;
+    const esBase = !!(base && base.id === id);
+    const e = esBase ? base : (rutina && rutina.entrenos.find((x) => x.id === id));
     if (!e) { location.hash = "#/"; return; }
 
     const items = e.ejercicios.map((ej, i) => {
@@ -114,7 +128,13 @@
       ${topbar(true)}
       <h1>${esc(e.nombre)}</h1>
       ${e.foco ? `<p class="subtitle">${esc(e.foco)}</p>` : ""}
-      <ol class="ejercicios">${items}</ol>`;
+      <ol class="ejercicios">${items}</ol>
+      ${base && !esBase ? `
+      <a class="entreno-btn entreno-base siguiente" href="#/entreno/${esc(base.id)}" style="text-decoration:none">
+        <span class="foco">Y para terminar, la base fija</span>
+        <span class="name">${esc(base.nombre)} →</span>
+        <span class="count">${base.ejercicios.length} ejercicios</span>
+      </a>` : ""}`;
     window.scrollTo(0, 0);
   }
 

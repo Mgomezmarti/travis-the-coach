@@ -1,6 +1,6 @@
 // Service worker: red primero (para ver siempre tus últimos cambios),
 // caché como respaldo cuando no hay cobertura en el gimnasio.
-const CACHE = "travis-v1";
+const CACHE = "travis-v2";
 const FILES = [
   "./", "index.html", "styles.css", "app.js", "data/rutinas.js",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"

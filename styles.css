@@ -145,6 +145,12 @@ h1 {
 }
 .entreno-btn:active .count { color: inherit; }
 
+/* Base fija (abdominales): borde terracota para distinguirla */
+.entreno-list + .question { margin-top: 32px; }
+.entreno-base { border-color: var(--accent); }
+.entreno-btn.siguiente { margin-top: 28px; }
+.entreno-btn.siguiente .foco { margin: 0 0 6px; }
+
 /* ---------- Vista entreno ---------- */
 .ejercicios { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
 
