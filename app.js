@@ -80,7 +80,7 @@
 
     const b = rutina.base;
     const baseHtml = b ? `
-      <p class="question">Siempre</p>
+      <p class="question">Core</p>
       <nav class="entreno-list">
         <a class="entreno-btn entreno-base" href="#/entreno/${esc(b.id)}" style="text-decoration:none">
           <span class="name">${esc(b.nombre)}</span>
@@ -110,8 +110,12 @@
       const stats = [];
       if (ej.series) stats.push(`<div class="stat"><span class="label">Series</span><span class="value">${esc(ej.series)}</span></div>`);
       if (ej.peso)   stats.push(`<div class="stat"><span class="label">Peso ref.</span><span class="value">${esc(ej.peso)}</span></div>`);
+      const fotos = (ej.imagenes || []).length ? `
+          <div class="fotos">${ej.imagenes.map((src, k) => `
+            <figure><img src="${esc(src)}" alt="${esc(ej.nombre)}: ${k === 0 ? "inicio" : "final"}" loading="lazy"></figure>`).join("")}
+          </div>` : "";
       return `
-        <li class="ej">
+        <li class="ej">${fotos}
           <div class="ej-head">
             <span class="ej-num" aria-hidden="true">${i + 1}</span>
             <div>

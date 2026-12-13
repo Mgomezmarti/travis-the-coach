@@ -7,6 +7,7 @@
 //    series        (opcional)    ej. "4×8-10"
 //    peso          (opcional)    peso de referencia, ej. "60-80 kg"
 //    indicaciones  (opcional)    tips de técnica
+//    imagenes      (opcional)    fotos de inicio y final, ej. ["img/ejercicios/x-0.jpg", "img/ejercicios/x-1.jpg"]
 //
 //  "base" es un bloque fijo (abdominales) que se hace siempre,
 //  elijas el entreno que elijas. Mismos campos que un entreno.
@@ -24,6 +25,7 @@ window.RUTINAS = [
       ejercicios: [
         {
           nombre: "Dead bug lento",
+          imagenes: ["img/ejercicios/dead-bug-0.jpg", "img/ejercicios/dead-bug-1.jpg"],
           grupo: "Core profundo",
           series: "3×6-8 por lado",
           peso: "Peso corporal",
@@ -31,6 +33,7 @@ window.RUTINAS = [
         },
         {
           nombre: "Crunch inverso en banco",
+          imagenes: ["img/ejercicios/crunch-inverso-banco-0.jpg", "img/ejercicios/crunch-inverso-banco-1.jpg"],
           grupo: "Abdomen bajo",
           series: "3×10-12",
           peso: "Peso corporal",
@@ -38,6 +41,7 @@ window.RUTINAS = [
         },
         {
           nombre: "Crunch en polea alta de rodillas",
+          imagenes: ["img/ejercicios/crunch-polea-rodillas-0.jpg", "img/ejercicios/crunch-polea-rodillas-1.jpg"],
           grupo: "Recto abdominal",
           series: "3×10-12",
           peso: "15-25 kg",
@@ -45,6 +49,7 @@ window.RUTINAS = [
         },
         {
           nombre: "Pallof press en polea",
+          imagenes: ["img/ejercicios/pallof-press-0.jpg", "img/ejercicios/pallof-press-1.jpg"],
           grupo: "Oblicuos · antirrotación",
           series: "3×8-10 por lado",
           peso: "7,5-12,5 kg",
